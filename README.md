@@ -1,56 +1,73 @@
-# MDocr v1.0
+# MDocr v1.0.0
 
-Windows desktop OCR and editable-document extraction.
+Windows desktop OCR and editable-document extraction for Arabic and English documents.
+Open or paste a PDF or image, extract text page by page, edit it in a document editor
+with Arabic RTL and justified paragraphs preserved, and export to TXT, Markdown,
+Word (RTF) or DOCX — including your edits. PDF *export* is intentionally not offered;
+embedded PDF text can be extracted natively.
 
-Open or paste a PDF or image, extract text page by page with the engine of your
-choice, review and edit the result in the built-in editor (Arabic RTL and
-justified paragraphs preserved), then export to TXT, Markdown, Word (RTF) or
-DOCX — with your edits included. PDF export is not offered.
+![MDocr main window](https://raw.githubusercontent.com/moshraheem-sudo/MDocr/main/docs/screenshots/app-main.png)
 
-## Install
+![MDocr editor with Arabic OCR result](https://raw.githubusercontent.com/moshraheem-sudo/MDocr/main/docs/screenshots/app-editor.png)
 
-- **Setup (recommended):** `MDocr-v1.0-Setup.exe` — installs to Program Files,
-  Start-menu and optional desktop shortcuts.
-- **Portable:** unzip `MDocr-v1.0-win-x64-FINAL.zip` anywhere and run
-  `Moss.Native.exe`. No installation needed; model/runtime data is kept in a
-  `data` folder next to the executable.
+## Highlights
 
-Requires 64-bit Windows 10/11. The portable build is self-contained
-(.NET runtime included).
+- **Multiple verified OCR engines**, selectable per extraction with the used engine
+  always shown in the status bar (no silent substitution):
+  OCRia-nano 1.5, PaddleOCR PP-OCRv5 (Arabic, English), Squiddle PP-OCRv6
+  (Tiny/Small/Medium), Tesseract (Fast/Best/Standard), EasyOCR (Arabic/English/Mixed),
+  Windows OCR (Arabic/English), Native PDF text, and an engine-compare mode.
+- **Editable-document workflow:** Original / Formatted / Structured result views, a
+  rich editor with fonts, lists and find/replace, and exports that carry your edits.
+- **Arabic-first formatting:** RTL paragraphs, justification and complex-script runs
+  are preserved in DOCX (`<w:bidi/>` / justified) and RTF output.
+- **On-demand components:** optional engines, models and runtimes download through
+  the built-in Model Manager / Runtime Manager with size and SHA-256 verification
+  before installation. Nothing heavyweight is bundled or auto-activated.
 
-## Engines and models
+## Installation
 
-Engines are selected per extraction; the engine used is reported in the status
-bar and no substitute is ever used silently. Optional models and runtimes are
-downloaded on demand via **Model Manager** / **Runtime Manager** (SHA-256
-verified before install); they are not bundled in the portable ZIP.
+**Setup (recommended):** run `MDocr-v1.0-Setup.exe`. Per-user install (no admin
+rights required), Start Menu shortcut, optional desktop icon. Upgrades and
+uninstalls preserve everything under the app's `data` folder (downloaded models,
+runtimes, settings and logs).
 
-Included/provisioned paths: OCRia-nano 1.5, PaddleOCR PP-OCRv5 (Arabic,
-English), Squiddle PP-OCRv6 (Tiny/Small/Medium), Tesseract (Fast/Best/
-Standard), EasyOCR (Arabic/English/Mixed), Windows OCR (Arabic/English),
-Native PDF text, and an engine-compare mode. Nuqta GGUF engines are listed as
-verification-required until their models and benchmark pass locally.
+**Portable:** unzip `MDocr-v1.0-win-x64-FINAL.zip` anywhere and run
+`Moss.Native.exe`. Self-contained (.NET runtime included). Model/runtime data is
+kept in a `data` folder next to the executable.
 
-> **OCRia-nano license note:** the OCRia-nano weights are covered by the
-> OCRia-nano-1 Model License (personal/research use permitted; a competing
-> OCR product may need separate permission). They are not bundled; see
-> `LICENSES.md`.
+### System requirements
 
-## Verify your download
+- 64-bit Windows 10 or Windows 11
+- 4 GB RAM minimum (8 GB recommended for EasyOCR)
+- No GPU required; all bundled engines run on CPU
+- Internet access only for optional model/runtime downloads
 
-Compare the SHA-256 of your download against `SHA256SUMS.txt` from the release:
+### Verify your download
+
+Compare the SHA-256 of your file with `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\\MDocr-v1.0-win-x64-FINAL.zip -Algorithm SHA256
+Get-FileHash .\MDocr-v1.0-Setup.exe -Algorithm SHA256
 ```
 
-## Development launch
+## Optional runtimes (`runtimes-v1` release)
 
-`RUN_DEV.bat` builds incrementally and launches the app from source.
-`RUN_SAFE_BUILD.bat` produces the verified release stage under
-`distribution\\win-x64-next`. See `CHECKPOINT.md` for the release audit trail.
+Tesseract and EasyOCR runtimes are published as the separate **`runtimes-v1`**
+release. The app's Runtime Manager downloads, hash-verifies and installs them
+automatically — no environment variables or manual steps needed.
 
-## Licenses
+## Licensing
 
-See `LICENSES.md` (also bundled in the portable ZIP) for the full
-redistribution audit of bundled components, downloadable runtimes and models.
+See `LICENSES.md` in this repository for the full redistribution audit.
+Note: the **OCRia-nano** model weights are covered by the OCRia-nano-1 Model
+License (personal/research use permitted; a competing OCR product may need
+separate permission). Weights are not bundled with MDocr and are downloaded
+only when you choose them in Model Manager.
+
+## Notes
+
+- Nuqta GGUF engines are listed as *verification required* until their models
+  and local benchmark pass; they are not operational in this release.
+- Downloaded models/runtimes and your documents are never deleted by setup
+  upgrades or uninstalls.
