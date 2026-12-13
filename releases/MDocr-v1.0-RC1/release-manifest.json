@@ -1,0 +1,159 @@
+{
+  "release": "MDocr v1.0 RC1",
+  "status": "source checkpoint only; final build and installer blocked by Safe Mode",
+  "sourceFiles": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3512,
+      "sha256": "9293550DB763499F11FF50E242F7355DB39A8EB8E9D516E994E944442DF7A854"
+    },
+    {
+      "path": "SAFE_BUILD.ps1",
+      "bytes": 15923,
+      "sha256": "3AFD942527409252C24AC3E0FED8DF3C8B7812889D5ADC00C6E77453BBC4F2D2"
+    },
+    {
+      "path": "RUN.bat",
+      "bytes": 674,
+      "sha256": "B7496DCAE7AF6ACA6341ED85FA5BDBAD5885C5AB33E5719E5DF204B165A4DDC7"
+    },
+    {
+      "path": "RUN_DEV.bat",
+      "bytes": 1385,
+      "sha256": "F54468D10146571BC5980A660A039E31B77EFAB5DD470D0078AEA2C508901E31"
+    },
+    {
+      "path": "BUILD_EXE.bat",
+      "bytes": 1216,
+      "sha256": "655170C74CF51F99129E84EE305B7335BA84CCEF828C1AC7F2BA0B89286B29DB"
+    },
+    {
+      "path": "MOSS_OCR_Studio.py",
+      "bytes": 15546,
+      "sha256": "ABAA16CCFA6592AFD0BF22485E49BB1383A8CDD4A71B902184F7D584F992304D"
+    },
+    {
+      "path": "native-wpf/Moss.Native/App.xaml",
+      "bytes": 389,
+      "sha256": "20A5AB1337842274FF457D887EE4DE6A403269AEC008B186B5D1C6B6105FF093"
+    },
+    {
+      "path": "native-wpf/Moss.Native/App.xaml.cs",
+      "bytes": 4659,
+      "sha256": "338C3B34ED1FF28BCABF39A1A4CE82A5FEEACCF6CFE93576E2C43C0E5E9401F2"
+    },
+    {
+      "path": "native-wpf/Moss.Native/MainWindow.xaml",
+      "bytes": 27341,
+      "sha256": "DE0EEE24E6BFCAF650C94D74883CC054C66D17D86CBA3D23DA3AD50163093AE0"
+    },
+    {
+      "path": "native-wpf/Moss.Native/MainWindow.xaml.cs",
+      "bytes": 160577,
+      "sha256": "AF8EDDF579B5C533B255F72E3039224061170AD19E038188874C561504663EEB"
+    },
+    {
+      "path": "native-wpf/Moss.Native/ModelManagerWindow.cs",
+      "bytes": 63985,
+      "sha256": "D276E04B2408177B3B7AC823E8F6F367C362D40573EFC869B31BFB56047FCB11"
+    },
+    {
+      "path": "native-wpf/Moss.Native/RuntimeManagerWindow.cs",
+      "bytes": 10788,
+      "sha256": "F562E4F605846C0E3EA958B087C6C4C265A175F4101605D21B83F3A1AB1E5928"
+    },
+    {
+      "path": "native-wpf/Moss.Native/ModelRegistry.cs",
+      "bytes": 38143,
+      "sha256": "40EA742B4EF00C14001E5D4D36F26B2E608DC58749DAF92B5205B080743C3129"
+    },
+    {
+      "path": "native-wpf/Moss.Native/ModelSetup.cs",
+      "bytes": 8846,
+      "sha256": "BCDC7CE9243CB0E4E1B59086C41374F9FF3FC2FFBB4B7828F7B25BC979A1B75D"
+    },
+    {
+      "path": "native-wpf/Moss.Native/NuqtaWorker.cs",
+      "bytes": 10584,
+      "sha256": "81EBA01DF8D83132F71851E6581BF9AF86308EAC8ED747D63B46AD3C66A226AF"
+    },
+    {
+      "path": "native-wpf/Moss.Native/AssemblyInfo.cs",
+      "bytes": 643,
+      "sha256": "3FAC2AF92385F676E9A941BEFD23FE38F0A5FA6167D4A3A88F07E730C5595CA3"
+    },
+    {
+      "path": "native-wpf/Moss.Native/Moss.Native.csproj",
+      "bytes": 917,
+      "sha256": "50D9DB0FAC92BB21DE16CCF2E79D00007810DD1BEAB7EE587E9FC64D93CA2D02"
+    },
+    {
+      "path": "native-wpf/Moss.Native/Assets/MDocr.ico",
+      "bytes": 116119,
+      "sha256": "10AC153F79081EC3723CCAB9258C0823FAAE025A0A7B9DBA9CA50CE063C64E8A"
+    },
+    {
+      "path": "native-wpf/Moss.Native/Assets/winocr.ps1",
+      "bytes": 3966,
+      "sha256": "160E44BE378E2BDEDC7321506A04BA7918FE66E227CBF193091D94C727A113B6"
+    },
+    {
+      "path": "native-wpf/Moss.Native/Assets/pdfium.dll",
+      "bytes": 7568384,
+      "sha256": "734D43C7BD52EC858C1896445267D87F5E2E44BDDF12F71A3C457883A6AEBBCD"
+    },
+    {
+      "path": "work/easyocr_worker.py",
+      "bytes": 8067,
+      "sha256": "12BE02227374E9853F9562474C38C8B42D8FEEA0014F97BBAAA350B9B54A2D3F"
+    },
+    {
+      "path": "src-tauri/tauri.conf.json",
+      "bytes": 605,
+      "sha256": "E55E32C6D31E1350C3B2D9BA44810F5ABBD774F9CA6C10759BC972CE820D1C7A"
+    },
+    {
+      "path": "src-tauri/src/main.rs",
+      "bytes": 49947,
+      "sha256": "9636CE68C02828807227E901D12C9D4139321C85BCAAA2CAB8A7702FEF0FA5DA"
+    },
+    {
+      "path": "src-tauri/src/paddle.rs",
+      "bytes": 30053,
+      "sha256": "D05B11AE8DAFC88F3D02835B9F6E42DE37EC2B4D1CEE827627E518D8233236E5"
+    },
+    {
+      "path": "installer/MDocr-v1.0-RC1.iss",
+      "bytes": 1911,
+      "sha256": "19470968A5F7808F9BE3B2067B2B8FAB0919BB602B17373F67D562C63A798AC9"
+    },
+    {
+      "path": "LICENSES.md",
+      "bytes": 540,
+      "sha256": "B511F444188F05639E5DC04F4FA64B791850D1500AB2ADEBFF42A4E8696AC67D"
+    }
+  ],
+  "separateRuntimeAssets": [
+    {
+      "path": "dist/runtimes/MDocr-EasyOCR-Runtime.zip",
+      "bytes": 266910464,
+      "sha256": "E173AB9A9034480C9E66295265FF445C95FF5B05E128192E875E29C45AF9A329"
+    },
+    {
+      "path": "dist/runtimes/MDocr-Tesseract-Runtime.zip",
+      "bytes": 75663404,
+      "sha256": "FC2C2C1E275A4C2006B2CEAD863095E23F96B01D2B8D3C6EB6A0AB935F8E1E0C"
+    },
+    {
+      "path": "dist/runtimes/runtime-catalog.json",
+      "bytes": 924,
+      "sha256": "E1A6F812E02B5AA1B38D5798746A293A3D0C2D1242E8788F406E4A3B7C185C39"
+    }
+  ],
+  "pendingInstaller": "dist/rc1/MDocr-v1.0-RC1-Setup.exe",
+  "installerInput": "distribution/win-x64-rc1",
+  "runtimeDownloadUrlEnvironmentVariables": [
+    "MDOCR_EASYOCR_RUNTIME_URL",
+    "MDOCR_TESSERACT_RUNTIME_URL"
+  ]
+}

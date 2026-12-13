@@ -1,0 +1,70 @@
+# Build outputs & binaries
+target/
+bin/
+obj/
+dist/
+dist-frontend/
+distribution/
+releases/
+node_modules/
+.cache/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+
+# Keep tracked native helper DLLs only if explicitly needed; exclude weights & runtimes
+data/models/
+data/runtimes/
+data/tools/
+data/logs/
+data/safe-mode.json
+data/ui-settings.json
+
+# Model weights & archives
+*.onnx
+*.gguf
+*.bin
+*.traineddata
+*.pt
+*.pth
+*.safetensors
+
+# Temporary, backup & generated files
+*.bak
+*.tmp
+*.log
+*.user
+*.suo
+work/bench/
+work/corpus/
+work/dev-launch/
+work/tess-runtime-stage/
+work/easyocr-runtime-stage/
+work/backups/
+work/diag/
+work/safe-logs/
+work/__pycache__/
+work/publish*/
+work/*.json
+work/*.out.txt
+work/*.txt
+CHECKPOINT.before-*
+CHECKPOINT.pre-*
+CHECKPOINT.resume-*
+CHECKPOINT.*.bak
+native-wpf/Moss.Native/obj/
+native-wpf/Moss.Native/bin/
+
+# IDE & OS
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Reference app / local scratch (never publish)
+App Kotline/
+Android/
+work/easyocr-runtime-stage/
+work/pdf-fixtures/

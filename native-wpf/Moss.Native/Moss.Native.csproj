@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\MDocr.ico</ApplicationIcon><UseWindowsForms>true</UseWindowsForms><PlatformTarget>x64</PlatformTarget><RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <Product>MDocr</Product><Title>MDocr v1.0</Title><Description>MDocr document OCR application</Description><Version>1.0.0</Version><FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup><Content Include="Assets\pdfium.dll"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content><Content Include="Assets\winocr.ps1"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content><Resource Include="Assets\MDocr.ico" /></ItemGroup>
+</Project>

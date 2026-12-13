@@ -1,0 +1,125 @@
+{
+ "ar": {
+  "OCRia-nano 1.5": {
+   "seconds": 0.79,
+   "cer": 0.0033,
+   "wer": 0.0213,
+   "chars": 302,
+   "cpu_seconds": 1.89,
+   "peak_mb": 276.0,
+   "ok": true,
+   "error": null
+  },
+  "PaddleOCR PP-OCRv5 Arabic": {
+   "seconds": 0.14,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "cpu_seconds": 0.06,
+   "peak_mb": 276.0,
+   "ok": false,
+   "error": "only one environment is allowed per process"
+  },
+  "Windows OCR ar-SA": {
+   "seconds": 0.52,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Windows OCR en-US": {
+   "seconds": 0.42,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Native PDF text (PDFium, via PyMuPDF here)": {
+   "seconds": 0.04,
+   "chars": 0,
+   "note": "no OCR"
+  }
+ },
+ "en": {
+  "OCRia-nano 1.5": {
+   "seconds": 0.82,
+   "cer": 0.0,
+   "wer": 0.0,
+   "chars": 290,
+   "cpu_seconds": 1.93,
+   "peak_mb": 276.0,
+   "ok": true,
+   "error": null
+  },
+  "PaddleOCR PP-OCRv5 Arabic": {
+   "seconds": 0.14,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "cpu_seconds": 0.05,
+   "peak_mb": 276.0,
+   "ok": false,
+   "error": "only one environment is allowed per process"
+  },
+  "Windows OCR ar-SA": {
+   "seconds": 0.49,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Windows OCR en-US": {
+   "seconds": 0.46,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Native PDF text (PDFium, via PyMuPDF here)": {
+   "seconds": 0.04,
+   "chars": 0,
+   "note": "no OCR"
+  }
+ },
+ "mixed": {
+  "OCRia-nano 1.5": {
+   "seconds": 0.88,
+   "cer": 0.0541,
+   "wer": 0.0682,
+   "chars": 246,
+   "cpu_seconds": 2.16,
+   "peak_mb": 276.0,
+   "ok": true,
+   "error": null
+  },
+  "PaddleOCR PP-OCRv5 Arabic": {
+   "seconds": 0.14,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "cpu_seconds": 0.05,
+   "peak_mb": 276.0,
+   "ok": false,
+   "error": "only one environment is allowed per process"
+  },
+  "Windows OCR ar-SA": {
+   "seconds": 0.47,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Windows OCR en-US": {
+   "seconds": 0.43,
+   "cer": 1.0,
+   "wer": 1.0,
+   "chars": 0,
+   "ok": false
+  },
+  "Native PDF text (PDFium, via PyMuPDF here)": {
+   "seconds": 0.04,
+   "chars": 0,
+   "note": "no OCR"
+  }
+ }
+}

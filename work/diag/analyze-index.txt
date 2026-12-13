@@ -1,0 +1,5 @@
+Analyzing minidump-0-121226-43156-01 : C:\WINDOWS\Minidump\121226-43156-01.dmp
+minidump-0-121226-43156-01 log bytes=84346
+Analyzing minidump-1-121226-57687-01 : C:\WINDOWS\Minidump\121226-57687-01.dmp
+minidump-1-121226-57687-01 log bytes=98772
+live dumps found: 0
