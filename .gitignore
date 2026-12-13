@@ -21,6 +21,7 @@ data/tools/
 data/logs/
 data/safe-mode.json
 data/ui-settings.json
+data/corpus/
 
 # Model weights & archives
 *.onnx
@@ -37,6 +38,8 @@ data/ui-settings.json
 *.log
 *.user
 *.suo
+*.pyc
+*.before
 work/bench/
 work/corpus/
 work/dev-launch/
@@ -54,8 +57,6 @@ CHECKPOINT.before-*
 CHECKPOINT.pre-*
 CHECKPOINT.resume-*
 CHECKPOINT.*.bak
-native-wpf/Moss.Native/obj/
-native-wpf/Moss.Native/bin/
 
 # IDE & OS
 .vs/
@@ -63,9 +64,4 @@ native-wpf/Moss.Native/bin/
 Thumbs.db
 Desktop.ini
 
-# Reference app / local scratch (never publish)
-App Kotline/
-Android/
-work/easyocr-runtime-stage/
 work/pdf-fixtures/
-!native-wpf/Moss.Native/Assets/pdfium.dll

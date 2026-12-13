@@ -462,12 +462,12 @@ NOT declared operational until that inference succeeds.
 
 ## Offline Cargo dependency resolution fixed (RUN_DEV exit 101)
 Root cause: launchers set no CARGO_HOME, so cargo used the default
-C:\Users\alarabi\.cargo, which has NO liteparse (verified: absent from its
+%USERPROFILE%.cargo, which has NO liteparse (verified: absent from its
 registry src and cache). `cargo build --offline --locked` therefore failed
 "no matching package named liteparse", exit 101.
 Exact previous environment (from src-tauri/target/release/deps/liteparse-*.d
 of the last successful build): CARGO_HOME =
-D:\App Window\MOSS OCR Studio\.cache\cargo, CARGO_TARGET_DIR unset
+<project>.cachergo, CARGO_TARGET_DIR unset
 (default src-tauri/target). That D: cache is complete: all 628 registry
 packages in Cargo.lock present as .crate files; platform-irrelevant src
 dirs simply not yet extracted (cargo extracts offline on demand).
@@ -611,7 +611,7 @@ Remaining:
 - No compile, app run, or tests performed. Verification status: static palette/resource inspection PASS; build/UI behavior NOT RUN under recovery gate.
 
 Exact next action: implement continuous page workspace in `MainWindow.xaml` and `MainWindow.xaml.cs` with bounded render cache and visible-page tracking; then redesign `ModelManagerWindow` around a compact registry-backed table and appropriate row actions; update this checkpoint after each meaningful edit. Keep builds and app execution blocked until the recovery prerequisite is cleared.
-IN_PROGRESS 2026-12-12. Prior WPF hashes match. Backup D:\App Window\MOSS OCR Studio\work\backups\viewer-20261212214246. Implement viewport rendering and model table in the three backed-up WPF files. Static review only.
+IN_PROGRESS 2026-12-12. Prior WPF hashes match. Backup <project>\work\backups\viewer-20261212214246. Implement viewport rendering and model table in the three backed-up WPF files. Static review only.
 Viewer source implemented. Canvas window tracks visible pages plus one on either side, serialized preview rendering and page-local crops. Next implement model table. Runtime NOT RUN.
 
 ## 2026-12-12 — Continuous viewer and compact manager implemented in WPF source
@@ -623,7 +623,7 @@ Viewer source implemented. Canvas window tracks visible pages plus one on either
 - SHA-256 MainWindow.xaml.cs 20B1EC485F387A0A0F6214B3EB087225F50BBE791A22B66903E2A7FD3B1B1A83
 - SHA-256 ModelManagerWindow.cs A93DD1FA1659F1BEC2F4551F261DBDE1B42F0427921DE1E1159D5B7509738BFA
 - Safe Mode build, launch, OCR and UI testing NOT RUN. Next after recovery clearance use incremental RUN_DEV, inspect mixed-size PDF navigation, zoom, rotation, crops and memory, progressive extraction, manager default persistence and downloads in isolated storage.
-IN_PROGRESS lightweight catalog, session-safe OCR and no-model staging. Static changes only. Recovery snapshot D:\App Window\MOSS OCR Studio\work\backups\light-20261212215836.
+IN_PROGRESS lightweight catalog, session-safe OCR and no-model staging. Static changes only. Recovery snapshot <project>\work\backups\light-20261212215836.
 
 ## Delivery update — continuous PDF viewer and model manager (2026-12-12)
 
@@ -1336,7 +1336,7 @@ Backups: `work/backups/nuqta-integration-source-20261213/`. Final SHA-256: `Main
 - AFTER: WPF build+publish OK (-m:1), Cargo OK (-j 1 --offline --locked). Staged distribution/win-x64-next. Moss.Native.exe SHA256 93C8250F579D0C3BD82F6F58245BE5415D17D83C64CFB82F9E7060F230AF46F1 (2026-12-13 15:11:40); worker SHA256 693B494F55C7BE4811C04A05D1A11D1855D1C044CE138BE94E155DFD36D2C1AF. win-x64-repaired untouched. Next: RUN_SAFE_TEST.bat
 
 ## Safe build checkpoint 20261213-151104
-- No Models Edition staged at D:\App Window\MOSS OCR Studio\distribution\MOSS OCR Studio - No Models Edition-20261213-151104 (598028149 bytes). License audit and clean-machine validation pending.
+- No Models Edition staged at <project>\distribution\MOSS OCR Studio - No Models Edition-20261213-151104 (598028149 bytes). License audit and clean-machine validation pending.
 
 ## Safe build checkpoint 20261213-173826
 - BEFORE: gates RAM 6658 MB, free commit 13933 MB, D: free 28.3 GB. Offline build starting; log work/safe-logs/build-20261213-173826.log
@@ -1345,7 +1345,7 @@ Backups: `work/backups/nuqta-integration-source-20261213/`. Final SHA-256: `Main
 - AFTER: WPF build+publish OK (-m:1), Cargo OK (-j 1 --offline --locked). Staged distribution/win-x64-next. Moss.Native.exe SHA256 93C8250F579D0C3BD82F6F58245BE5415D17D83C64CFB82F9E7060F230AF46F1 (2026-12-13 17:38:55); worker SHA256 F9CD54E200EA0BA427B7191EDE5D96146F82BEB8B9147FBA8D950A1EA609C0FE. win-x64-repaired untouched. Next: RUN_SAFE_TEST.bat
 
 ## Safe build checkpoint 20261213-173826
-- No Models Edition staged at D:\App Window\MOSS OCR Studio\distribution\MOSS OCR Studio - No Models Edition-20261213-173826 (212376437 bytes). License audit and clean-machine validation pending.
+- No Models Edition staged at <project>\distribution\MOSS OCR Studio - No Models Edition-20261213-173826 (212376437 bytes). License audit and clean-machine validation pending.
 
 ## RC1 final quality audit - 2026-12-13 (clean restage)
 - Worker bloat root cause fixed: tauri.conf frontendDist pointed at ../dist, embedding dist/runtimes ZIPs (343 MB) into moss-ocr-studio.exe (419 MB). Now dist-frontend (index.html+assets) is embedded; liteparse pinned =2.23.3. Worker rebuilt offline -j1: 33,283,072 B, SHA256 F9CD54E200EA0BA427B7191EDE5D96146F82BEB8B9147FBA8D950A1EA609C0FE.
@@ -1366,7 +1366,7 @@ Backups: `work/backups/nuqta-integration-source-20261213/`. Final SHA-256: `Main
 - AFTER: WPF build+publish OK (-m:1), Cargo OK (-j 1 --offline --locked). Staged distribution/win-x64-next. Moss.Native.exe SHA256 AB9E16B949734966A367D6D15D767463F8141D16830D1785F29A701A9A5CE123 (2026-12-13 17:57:09); worker SHA256 F9CD54E200EA0BA427B7191EDE5D96146F82BEB8B9147FBA8D950A1EA609C0FE. win-x64-repaired untouched. Next: RUN_SAFE_TEST.bat
 
 ## Safe build checkpoint 20261213-175644
-- No Models Edition staged at D:\App Window\MOSS OCR Studio\distribution\MOSS OCR Studio - No Models Edition-20261213-175644 (212376437 bytes). License audit and clean-machine validation pending.
+- No Models Edition staged at <project>\distribution\MOSS OCR Studio - No Models Edition-20261213-175644 (212376437 bytes). License audit and clean-machine validation pending.
 
 ## Final release completion - 2026-12-13
 - Preserved archive untouched: distribution/MDocr-v1.0-win-x64-RC1-clean.zip 94,918,787 B SHA256 0b8b400a79a83b130f680d7b0b06a7566b6c3460a62ef6046b15571a4e225643 (re-verified after all work).
@@ -1392,7 +1392,7 @@ Backups: `work/backups/nuqta-integration-source-20261213/`. Final SHA-256: `Main
 - AFTER: WPF build+publish OK (-m:1), Cargo OK (-j 1 --offline --locked). Staged distribution/win-x64-next. Moss.Native.exe SHA256 A1BF53C55FD073EA90A959B6DC033DB6B931A79971C770A9EDB0724F75C191A7 (2026-12-13 18:17:03); worker SHA256 F9CD54E200EA0BA427B7191EDE5D96146F82BEB8B9147FBA8D950A1EA609C0FE. win-x64-repaired untouched. Next: RUN_SAFE_TEST.bat
 
 ## Safe build checkpoint 20261213-181639
-- No Models Edition staged at D:\App Window\MOSS OCR Studio\distribution\MOSS OCR Studio - No Models Edition-20261213-181639 (212376437 bytes). License audit and clean-machine validation pending.
+- No Models Edition staged at <project>\distribution\MOSS OCR Studio - No Models Edition-20261213-181639 (212376437 bytes). License audit and clean-machine validation pending.
 
 ## Final distribution packaging - 2026-12-13
 - Preserved archives untouched (re-verified): RC1-clean 94,918,787 B 0b8b400a...; RC1-fixed 94,919,123 B c4c01525....
@@ -1452,3 +1452,9 @@ Backups: `work/backups/nuqta-integration-source-20261213/`. Final SHA-256: `Main
 ## 2026-12-13 — Final Release Verification Report
 - Generated `FINAL_RELEASE_VERIFICATION.md` with the full acceptance matrix.
 - All clean-PC runtime/download/OCR checks are marked `NOT TESTED` pending execution on a clean Windows Sandbox / VM.
+
+## Pivot note — MOSSStudioLocal distribution completed; MDocr v1.0.1 pending (2026-12-13)
+- Owner redirected final verification to completing GitHub distribution for the separate MOSSStudioLocal project (moshraheem-sudo/MOSSStudioLocal). That work is complete (see that repo's CHECKPOINT.md 2026-12-13 section; commit 154e041).
+- MDocr status unchanged by the pivot: published v1.0.0 (moshraheem-sudo/MDocr) and FINAL zip untouched; fixes for verification persistence + blank-page error reporting are implemented and the WPF app restaged (Moss.Native.exe 14CBF53F… in distribution/win-x64-next, worker F9CD54E2… unchanged), but GUI regression of those fixes has NOT yet been run.
+- Still pending for MDocr (not run — owner constraints forbid heavy inference/large downloads in the distribution pass; two GUI runtime-download attempts were aborted by session stops, leaving only empty runtime dirs in %TEMP%\published-test\app): in-app Tesseract/EasyOCR runtime downloads+activation in the isolated published-verification install, remaining model downloads/OCR (Paddle en, Squiddle, tessdata, EasyOCR models), native-PDF-text check, restart-persistence/no-redownload checks, and v1.0.1 portable+Setup preparation (do not publish without regression + owner approval).
+- Two elevated orphan test processes (Moss.Native PID 18604 + worker 5020 from the published-verification install) could not be terminated from this session (Access denied); they are idle and were left untouched rather than escalated.

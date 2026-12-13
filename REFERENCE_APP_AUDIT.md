@@ -1,4 +1,4 @@
-# Reference application audit — `D:\App Window\Ocr Md`
+# Reference application audit — `<reference-app>`
 
 Audit date: 2026-12-12. The reference folder was read only and was not changed.
 

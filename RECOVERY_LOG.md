@@ -66,8 +66,8 @@ Timeline reconstructed from file timestamps + Windows event logs
 ## 2026-12-12 — Elevated crash-dump diagnosis (approved, read-only)
 
 - WinDbg 1.2612.1001.0 was already installed (no download needed); its
-  amd64 cdb/kd were copied to D:\Tools\WinDbg because WindowsApps blocks
-  direct execution. Symbols cached in D:\Symbols. Logs in work/diag/.
+  amd64 cdb/kd were copied to <windbg-install> because WindowsApps blocks
+  direct execution. Symbols cached in <symbol-cache>. Logs in work/diag/.
 - MEMORY.DMP does not exist (Automatic dump type); both 2026-12-12 crashes
   were analysed from minidumps with cdb !analyze -v. Identical bucket:
   0x139_3_CORRUPT_LIST_ENTRY_vwififlt (FilterSendNetBufferListsCompleteLegacy

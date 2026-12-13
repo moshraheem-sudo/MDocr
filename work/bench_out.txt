@@ -1,3 +1,0 @@
-  File "D:\App Window\MOSS OCR Studio\work\bench_engines.py", line 97
-    entry[label] = {"seconds": round(seconds, 2), "cer": round(cer(ref, text), 4),
-IndentationError: unexpected indent

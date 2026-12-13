@@ -1,2 +1,0 @@
-HGST HTS725050A7E630: Temp=0 Wear=0 ReadErrorsTotal=0 WriteErrorsTotal= PowerOnHours=25588 StartStopCycleCount=9352
-SAMSUNG MZ7TE256HMHP-000L7: Temp=0 Wear=0 ReadErrorsTotal=0 WriteErrorsTotal= PowerOnHours=10663 StartStopCycleCount=

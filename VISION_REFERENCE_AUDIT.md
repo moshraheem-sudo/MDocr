@@ -1,6 +1,6 @@
 # OCR Vision AI v13.0 — static reference audit (2026-12-12)
 
-Read-only static audit of `D:\App Window\OCR Vision AI v13.0` (11 GB).
+Read-only static audit of `<reference-app>` (11 GB).
 Reference kept unchanged. No model was executed; hashes are SHA-256 of file
 bytes computed read-only. Safe Development Mode remains in force: nothing
 below was integrated or executed in this session.

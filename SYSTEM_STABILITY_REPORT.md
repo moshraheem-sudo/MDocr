@@ -66,7 +66,7 @@ system modification, no OCR/build executed.
   have run even if a debugger existed.
 - **Approval needed** (not requested implicitly): install Microsoft WinDbg
   (Microsoft Store) or the Windows SDK Debugging Tools, run elevated,
-  symbols redirected to D: (`cdb -y srv*D:\Symbols*https://msdl.microsoft.com/download/symbols -z <dump> -c "!analyze -v; q"`).
+  symbols redirected to D: (`cdb -y srv*<symbol-cache>*https://msdl.microsoft.com/download/symbols -z <dump> -c "!analyze -v; q"`).
 
 ### Dump availability (non-elevated view)
 
@@ -130,7 +130,7 @@ Runtime, PaddleOCR, or the foreground process must not be assumed guilty.
 
 Method: Microsoft WinDbg 1.2612.1001.0 (already installed; no download/install
 was needed). Its `cdb.exe` cannot execute from WindowsApps, so the amd64
-debugger folder was copied to `D:\Tools\WinDbg\`. Symbols: `srv*D:\Symbols*https://msdl.microsoft.com/download/symbols`.
+debugger folder was copied to `<windbg-install>\`. Symbols: `srv*<symbol-cache>*https://msdl.microsoft.com/download/symbols`.
 Logs: `work/diag/minidump-*.log`, `work/diag/inventory.txt`. No dump was
 modified or uploaded; no OCR/build/driver/system change was made.
 
