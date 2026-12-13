@@ -2,7 +2,7 @@
 import json, os, subprocess, sys, time, base64
 import pymupdf
 
-ROOT = r"D:\App Window\MOSS OCR Studio"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT + r"\work")
 from score import cer, wer
 

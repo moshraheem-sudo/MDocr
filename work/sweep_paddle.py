@@ -1,8 +1,8 @@
 """Sweep detector input size and crop padding, report CER and time."""
-import json, sys, time
+import json, os, sys, time
 import numpy as np, cv2, onnxruntime as ort
 
-ROOT = r"D:\App Window\MOSS OCR Studio"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = ROOT + r"\data\models\paddle-ppocrv5-ar"
 sys.path.insert(0, ROOT + r"\work")
 from score import cer, wer

@@ -71,10 +71,11 @@ def _sample_peak(root_pid, stop, peaks):
                 peaks[pid] = ws
         stop.wait(0.05)
 
-sys.path.insert(0, r"D:\App Window\MOSS OCR Studio\work")
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "work"))
 from score import cer, wer
 
-ROOT = r"D:\App Window\MOSS OCR Studio"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Benchmark the newly staged release worker only (build-manifest gated by SAFE_TEST).
 WORKER = ROOT + r"\distribution\win-x64-next\moss-ocr-studio.exe"
 

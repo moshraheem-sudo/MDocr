@@ -4,7 +4,9 @@ import numpy as np
 import cv2
 import onnxruntime as ort
 
-D = r"D:\App Window\MOSS OCR Studio\data\models\paddle-ppocrv5-ar"
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = os.path.join(ROOT, "data", "models", "paddle-ppocrv5-ar")
 DICT = [l for l in open(D + r"\rec_dict.txt", encoding="utf-8").read().split("\n")]
 
 def det_prep(img):

@@ -9,10 +9,11 @@ import subprocess
 import sys
 import time
 
-sys.path.insert(0, r"D:\App Window\MOSS OCR Studio\work")
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "work"))
 from score import cer, wer  # noqa: E402
 
-ROOT = r"D:\App Window\MOSS OCR Studio"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE = ROOT + r"\data\tools\tesseract\tesseract.exe"
 
 
