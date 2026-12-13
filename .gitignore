@@ -68,3 +68,4 @@ App Kotline/
 Android/
 work/easyocr-runtime-stage/
 work/pdf-fixtures/
+!native-wpf/Moss.Native/Assets/pdfium.dll
